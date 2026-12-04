@@ -1,0 +1,6 @@
+﻿Yöntem,FID ↓,KID ↓,FID iyileşmesi,KID iyileşmesi
+Beta-VAE,229.8486,0.249328,–,–
+GMM-Mu,164.1924,0.139991,%28.56,%43.85
+GMM-Z,203.6678,0.215781,%11.39,%13.45
+Original-Controlled,170.0390,0.152651,%26.02,%38.78
+Regularized-GMM-Mu,170.3110,0.152997,%25.90,%38.64

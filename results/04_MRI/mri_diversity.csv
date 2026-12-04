@@ -1,0 +1,7 @@
+﻿Yöntem,Ortalama Öklid,Ortalama SSIM,Çeşitlilik oranı
+Gerçek,15.3358,0.144050,1.000000
+Beta-VAE,8.2622,0.234889,0.538755
+GMM-Mu,11.3397,0.221517,0.739425
+GMM-Z,10.2197,0.251199,0.666397
+Original-Controlled,10.9942,0.234142,0.716901
+Regularized-GMM-Mu,10.9944,0.234117,0.716912

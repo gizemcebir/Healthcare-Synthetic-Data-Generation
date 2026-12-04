@@ -1,0 +1,42 @@
+# Experimental results
+
+Extracted from the original Turkish research report. Original captions and table values are preserved (including decimal commas where present). Figures containing real medical samples must be checked against dataset redistribution terms before public release.
+
+- [ecg_training_loss.png](01_ECG/ecg_training_loss.png) — Şekil 1. 1D Beta-VAE eğitim ve doğrulama kayıpları.
+- [ecg_reconstruction.png](01_ECG/ecg_reconstruction.png) — Şekil 2. Gerçek test sinyalleri ve Beta-VAE rekonstrüksiyonları. R tepesi ve genel dalga biçimi büyük ölçüde korunmaktadır; bu çıktı yeni veri üretimi değil rekonstrüksiyon örneğidir.
+- [ct_training_parameters.csv](02_CT/ct_training_parameters.csv) — Tablo 1. BT modellerinin eğitim parametreleri
+- [xray_dataset_cleaning.csv](03_Xray/xray_dataset_cleaning.csv) — Tablo 2. X-ray veri temizliği öncesi ve sonrası örnek sayıları
+- [xray_training_loss.png](03_Xray/xray_training_loss.png) — Şekil 3. Geliştirilmiş X-ray DCGAN eğitim kayıpları ve ayırt edici tahminleri. Eğitim sonunda gerçek skor yükselirken sentetik skor düşmektedir; ağ dengesi tamamen sağlanmış değildir.
+- [xray_validation_metrics.png](03_Xray/xray_validation_metrics.png) — Şekil 4. Normal ve EMA üreticilerin doğrulama FID/KID eğrileri; seçilen EMA modeli 180. epoch’tadır.
+- [mri_latent_pca.png](04_MRI/mri_latent_pca.png) — Şekil 5. İlk MR modelinde PCA ile gizil uzay karşılaştırması. Eğitim temsillerinin standart normalden daha geniş yayılması GMM örneklemesinin gerekçesidir.
+- [mri_training_loss.png](04_MRI/mri_training_loss.png) — Şekil 6. Yeniden eğitilen MR Beta-VAE toplam ve rekonstrüksiyon kayıpları. Eğriler başlangıçta hızla azalmakta, ilerleyen epoch’larda yataylaşmaktadır.
+- [mri_gmm_aic_bic.png](04_MRI/mri_gmm_aic_bic.png) — Şekil 7. GMM-Mu ve GMM-Z için AIC/BIC eğrileri. BIC minimumları farklı bileşen sayılarına karşılık gelmektedir.
+- [mri_variance_floor_validation.csv](04_MRI/mri_variance_floor_validation.csv) — Tablo 3. Varyans alt sınırı için kontrollü doğrulama sonuçları
+- [ecg_signal_metrics.csv](01_ECG/ecg_signal_metrics.csv) — Tablo 4. EKG sinyal istatistikleri ve dağılım karşılaştırması
+- [ecg_signal_comparison.png](01_ECG/ecg_signal_comparison.png) — Şekil 8. Gerçek ve sentetik ortalama EKG sinyalleri. GMM, R tepesi genliğini gerçek sinyale yaklaştırırken T dalgasındaki fark devam etmektedir.
+- [ecg_psd_comparison.png](01_ECG/ecg_psd_comparison.png) — Şekil 9. Güç spektral yoğunluğu karşılaştırması. GMM eğrisi gerçek EKG’nin frekans dağılımına daha yakındır.
+- [ct_model_comparison.csv](02_CT/ct_model_comparison.csv) — Tablo 5. BT modellerinin kalite, çeşitlilik ve yakınlık karşılaştırması
+- [ct_improved_training_loss.png](02_CT/ct_improved_training_loss.png) — Şekil 10. Geliştirilmiş BT DCGAN eğitim kayıpları (150 epoch). Üretici kaybının yükselmesi ayırt edici baskınlığının sürdüğünü düşündürmektedir.
+- [ct_baseline_samples.png](02_CT/ct_baseline_samples.png) — Şekil 11. İlk DCGAN ile gerçek ve sentetik karaciğer BT örnekleri. Genel organ biçimi öğrenilmiş olmakla birlikte ayrıntı kayıpları vardır.
+- [ct_improved_samples.png](02_CT/ct_improved_samples.png) — Şekil 12. DCGAN + EMA gerçek ve sentetik BT örnekleri. Genel anatomik görünüm korunmaya çalışılmıştır.
+- [ct_wgan_gp_samples.png](02_CT/ct_wgan_gp_samples.png) — Şekil 13. WGAN-GP gerçek ve sentetik BT örnekleri. Bazı sentetik görüntülerde bulanıklık ve doku farklılıkları görülmektedir.
+- [ct_ema_pixel_distribution.png](02_CT/ct_ema_pixel_distribution.png) — Şekil 14. DCGAN + EMA piksel yoğunluğu dağılımı. Gerçek dağılımdaki düşük yoğunluk tepesi tam olarak yakalanamamıştır.
+- [ct_wgan_gp_pixel_distribution.png](02_CT/ct_wgan_gp_pixel_distribution.png) — Şekil 15. WGAN-GP piksel yoğunluğu dağılımı. Yoğunluk tepesindeki farklılık dağılım hatalarıyla uyumludur.
+- [ct_feature_nearest_neighbors.png](02_CT/ct_feature_nearest_neighbors.png) — Şekil 16. DCGAN + EMA için özellik uzayında en yakın eğitim örnekleri. Görsel yakınlık tek başına kopyalama kanıtı değildir.
+- [xray_fid_kid.csv](03_Xray/xray_fid_kid.csv) — Tablo 6. X-ray test FID ve KID sonuçları
+- [xray_baseline_samples.png](03_Xray/xray_baseline_samples.png) — Şekil 17. Başlangıç DCGAN gerçek ve sentetik akciğer röntgeni örnekleri.
+- [xray_improved_samples.png](03_Xray/xray_improved_samples.png) — Şekil 18. Geliştirilmiş EMA üreticinin gerçek ve sentetik X-ray örnekleri. Akciğer alanları ve genel göğüs yapısı gözlenebilmekle birlikte klinik pnömoni bulguları doğrulanmamıştır.
+- [xray_pixel_statistics.csv](03_Xray/xray_pixel_statistics.csv) — Tablo 7. X-ray piksel dağılımı ve istatistiksel hata karşılaştırması
+- [xray_pixel_distribution.png](03_Xray/xray_pixel_distribution.png) — Şekil 19. Gerçek ve sentetik X-ray piksel yoğunluğu histogramı. Dağılımlar büyük ölçüde örtüşmekte, bazı yoğunluk aralıklarında fark kalmaktadır.
+- [xray_nearest_neighbors.png](03_Xray/xray_nearest_neighbors.png) — Şekil 20. Geliştirilmiş X-ray modelinde en yakın komşu örnekleri.
+- [mri_baseline_comparison.csv](04_MRI/mri_baseline_comparison.csv) — Tablo 8. İlk MR deneyinde Beta-VAE ve GMM karşılaştırması
+- [mri_baseline_samples.png](04_MRI/mri_baseline_samples.png) — Şekil 21. İlk MR deneyinde gerçek, Beta-VAE ve GMM örnekleri. GMM örnekleri daha belirgin kontrast göstermektedir.
+- [mri_retrained_comparison.csv](04_MRI/mri_retrained_comparison.csv) — Tablo 9. Temizlenmiş eğitimle elde edilen MR test sonuçları (400 örnek/yöntem)
+- [mri_model_comparison.png](04_MRI/mri_model_comparison.png) — Şekil 22. Yeniden eğitilen MR modelinde gerçek, Beta-VAE, GMM-Mu ve GMM-Z örnekleri. GMM-Mu daha belirgin yapılar üretmekle birlikte bazı örnekler birbirine çok benzerdir.
+- [mri_reconstruction.png](04_MRI/mri_reconstruction.png) — Şekil 23. Seçilen MR Beta-VAE modelinin gerçek ve yeniden oluşturulan görüntüleri. İnce anatomik ayrıntılarda kayıp bulunmaktadır.
+- [mri_regularization_comparison.csv](04_MRI/mri_regularization_comparison.csv) — Tablo 10. Aynı rastgele örnekleme ile varyans düzenlileştirmesi öncesi ve sonrası
+- [mri_similarity_analysis.png](04_MRI/mri_similarity_analysis.png) — Şekil 24. Kontrollü ve düzenlileştirilmiş MR örneklerinin eğitim kümesine maksimum SSIM ile eşleştirilmesi. Yüksek benzerlikli örnekler tamamen ortadan kalkmamıştır.
+- [mri_pixel_statistics.csv](04_MRI/mri_pixel_statistics.csv) — Tablo 11. Yeniden eğitilen MR modellerinin piksel istatistikleri
+- [mri_diversity.csv](04_MRI/mri_diversity.csv) — Tablo 12. MR görüntülerinin çiftler arası çeşitliliği
+- [mri_ssim_distributions.png](04_MRI/mri_ssim_distributions.png) — Şekil 25. Düzenlileştirme öncesindeki MR yöntemlerinin eğitim kümesine maksimum SSIM ve kendi içindeki maksimum SSIM dağılımları. GMM-Mu grubundaki yüksek benzerlikler düzenlileştirme ihtiyacını göstermektedir.
+- [overall_model_summary.csv](05_Comparison/overall_model_summary.csv) — Tablo 13. Model geliştirme sürecinin genel özeti

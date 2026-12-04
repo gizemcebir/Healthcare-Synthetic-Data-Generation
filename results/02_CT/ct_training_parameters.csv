@@ -1,0 +1,16 @@
+﻿Parametre,Baseline DCGAN,DCGAN + EMA,WGAN-GP
+Görüntü boyutu,64×64,64×64,64×64
+Latent boyut,100,100,100
+Batch boyutu,64,64,64
+Eğitim epoch,50,150,150
+Seçilen epoch,50,150,130
+Generator LR,"0,0002","0,0002","0,0001"
+Discriminator/Critic LR,"0,0002","0,0001","0,0001"
+Optimizasyon,Adam,Adam,Adam
+Adam beta1,"0,5","0,5","0,0"
+Adam beta2,"0,999","0,999","0,9"
+Label smoothing,Yok,"0,9",Uygulanmaz
+EMA,Yok,"0,999","0,999"
+Gradient Penalty,Yok,Yok,10
+D/C güncelleme oranı,1:1,1:1,5:1
+Kayıp fonksiyonu,BCE,BCE,Wasserstein + GP

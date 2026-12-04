@@ -1,0 +1,13 @@
+﻿Değerlendirme metriği,Beta-VAE,Beta-VAE + GMM,İyileşme
+Wasserstein Distance ↓,"0,068287","0,037265","%45,43"
+Jensen-Shannon Distance ↓,"0,425884","0,323016","%24,15"
+FID (400) ↓,"193,3838","147,6144","%23,67"
+KID (400) ↓,"0,199687","0,135110","%32,34"
+Filtrelenmiş FID ↓,"213,5594","170,4521","%20,19"
+Filtrelenmiş KID ↓,"0,199690","0,149546","%25,11"
+Ortalama parlaklık hatası ↓,"0,024944","0,000946","%96,21"
+Kontrast hatası ↓,"0,074096","0,035065","%52,68"
+Öklid çeşitlilik oranı,"%54,10","%67,72","+13,62 puan"
+Çiftler arası SSIM ↓,"0,218992","0,241562",Kötüleşme
+Benzersiz sentetik görüntü,400,400,Eşit
+Birebir eğitim kopyası,0,0,Eşit

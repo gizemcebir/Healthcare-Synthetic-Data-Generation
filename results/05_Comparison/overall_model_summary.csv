@@ -1,0 +1,5 @@
+﻿Veri,Başlangıç / sorun,Nihai tercih
+EKG,1D VAE; düşük genlik,Beta-VAE + GMM; son aşamada değişmedi
+BT,DCGAN; D baskınlığı,DCGAN + EMA; WGAN-GP alternatif
+X-ray,DCGAN; dağılım hatası ve tekrarlar,Temiz veri + DCGAN + EMA
+MR,Beta-VAE + GMM; veri sızıntısı ve tekrar,Temiz veri + düzenlileştirilmiş GMM-Mu

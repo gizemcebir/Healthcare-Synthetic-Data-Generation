@@ -1,0 +1,6 @@
+﻿Metrik,Baseline,DCGAN + EMA,Temiz test
+Wasserstein,"0,014908","0,003393","0,003297"
+JS Distance,"0,052972","0,032521","0,032603"
+Parlaklık hatası,"0,013214","0,001321","0,000877"
+Kontrast hatası,"0,003184","0,002926","0,002848"
+Entropi hatası,"0,000630","0,049775","0,048276"

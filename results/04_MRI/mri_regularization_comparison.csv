@@ -1,0 +1,8 @@
+﻿Metrik,Önce,Sonra,Değişim
+Test FID,170.0390,170.3110,%0.16 artış
+Test KID,0.152651,0.152997,%0.23 artış
+Minimum çift mesafesi,0.104188,1.302387,%1150 artış
+SSIM ≥ 0.95 çift,9,3,%66.67 azalma
+SSIM ≥ 0.99 çift,4,0,%100 azalma
+Eğitim SSIM ≥ 0.90,5,2,%60 azalma
+Çeşitlilik oranı,0.716901,0.716912,Yaklaşık sabit
