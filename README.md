@@ -29,14 +29,17 @@ Baseline models are evaluated and enhanced through different training strategies
 - Investigate data leakage, duplicate samples, and potential model memorization.
 - Analyze the trade-off between generation quality and diversity.
 
+
 ## Datasets
 
-| Modality | Dataset | Selected Data |
-|---|---|---|
-| ECG | MIT-BIH Arrhythmia Database | Normal heartbeats |
-| CT | OrganAMNIST | Liver |
-| X-ray | PneumoniaMNIST | Pneumonia |
-| MRI | Brain Tumor MRI Dataset | No Tumor |
+| Modality | Dataset | Selected Data | Source |
+|---|---|---|---|
+| ECG | MIT-BIH Arrhythmia Database | Normal heartbeats | [PhysioNet](https://physionet.org/content/mitdb/1.0.0/) |
+| CT | OrganAMNIST | Liver | [MedMNIST](https://medmnist.com/) |
+| X-ray | PneumoniaMNIST | Pneumonia | [MedMNIST](https://medmnist.com/) |
+| MRI | Brain Tumor MRI Dataset | No Tumor | [Kaggle](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) |
+
+Raw datasets are not included in this repository. Please obtain the datasets from their original sources and comply with their respective licenses and usage conditions.
 
 
 ## Project Notebooks
@@ -329,3 +332,12 @@ This project was conducted as part of graduate-level research in Computer Engine
 ## Disclaimer
 
 This project is intended for academic and research purposes only. Generated samples are not intended for clinical diagnosis, treatment, or medical decision-making.
+
+
+## References
+
+1. Moody, G. B., & Mark, R. G. (2005). MIT-BIH Arrhythmia Database, Version 1.0.0. PhysioNet. [DOI: 10.13026/C2F305](https://doi.org/10.13026/C2F305)
+
+2. Brain Tumor MRI Dataset. Kaggle. [Dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset)
+
+3. Yang, J., et al. (2023). MedMNIST v2: A large-scale lightweight benchmark for 2D and 3D biomedical image classification. Scientific Data, 10, 41. [DOI: 10.1038/s41597-022-01721-8](https://doi.org/10.1038/s41597-022-01721-8)
