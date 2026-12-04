@@ -7,6 +7,26 @@
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-Generative%20Models-blue)
 ![Healthcare](https://img.shields.io/badge/Domain-Healthcare-green)
 
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Research Objectives](#research-objectives)
+- [Datasets](#datasets)
+- [Project Notebooks](#project-notebooks)
+- [Methodology](#methodology)
+- [Evaluation Metrics](#evaluation-metrics)
+- [Experimental Results](#experimental-results)
+- [Visual Results](#visual-results)
+- [Key Findings](#key-findings)
+- [Technologies](#technologies)
+- [Installation and Usage](#installation-and-usage)
+- [Limitations](#limitations)
+- [Future Work](#future-work)
+- [Research Report](#research-report)
+- [References](#references)
+
+
 ## Project Overview
 
 This research project investigates deep learning-based synthetic data generation across four healthcare data modalities:
@@ -19,6 +39,21 @@ This research project investigates deep learning-based synthetic data generation
 The study explores generative models, latent space modeling, training optimization, data leakage detection, and synthetic data quality assessment.
 
 Baseline models are evaluated and enhanced through different training strategies and sampling techniques to improve distribution similarity, generation quality, and diversity while investigating potential memorization risks.
+
+
+## Research Highlights
+
+| Modality | Main Achievement |
+|---|---|
+| ECG | 82.39% reduction in PSD error |
+| CT | 10.99% reduction in FID |
+| X-ray | 69.04% reduction in FID |
+| MRI | 100% reduction in highly similar pairs (SSIM ≥ 0.99) in the controlled experiment |
+
+The project includes 8 experimental notebooks,
+4 healthcare data modalities, multiple generative
+architectures, and a comprehensive research report.
+
 
 ## Research Objectives
 
