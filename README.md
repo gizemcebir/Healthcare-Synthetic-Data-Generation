@@ -38,6 +38,21 @@ Baseline models are evaluated and enhanced through different training strategies
 | X-ray | PneumoniaMNIST | Pneumonia |
 | MRI | Brain Tumor MRI Dataset | No Tumor |
 
+
+## Project Notebooks
+
+| No. | Modality | Method | Notebook |
+|---|---|---|---|
+| 01 | ECG | VAE, Beta-VAE & GMM | [View Notebook](notebooks/01_ECG_Baseline_VAE.ipynb) |
+| 02 | CT | Baseline DCGAN | [View Notebook](notebooks/02_CT_Baseline_DCGAN.ipynb) |
+| 03 | CT | Improved DCGAN + EMA | [View Notebook](notebooks/03_BT_Improved_DCGAN_EMA.ipynb) |
+| 04 | CT | Alternative WGAN-GP | [View Notebook](notebooks/04_BT_Alternative_WGAN_GP.ipynb) |
+| 05 | X-ray | Baseline DCGAN | [View Notebook](notebooks/05_Xray_Baseline_DCGAN.ipynb) |
+| 06 | X-ray | Improved DCGAN + EMA | [View Notebook](notebooks/06_Xray_Improved_DCGAN_EMA.ipynb) |
+| 07 | MRI | Baseline Beta-VAE + GMM | [View Notebook](notebooks/07_MRI_Baseline_BetaVAE_GMM.ipynb) |
+| 08 | MRI | Improved Beta-VAE + GMM | [View Notebook](notebooks/08_MRI_Improved_BetaVAE_GMM.ipynb) |
+
+
 ## Methodology
 
 ### 1. ECG Synthetic Data Generation
@@ -162,6 +177,60 @@ Regularized GMM-Mu achieved a balance between generation quality and reduced sam
 
 The regularization strategy reduced highly similar synthetic image pairs with only a 0.16% increase in FID in the controlled comparison.
 
+
+## Visual Results
+
+### 1. ECG Signal Generation
+
+#### Real vs. Synthetic ECG Signals
+
+![ECG Signal Comparison](results/01_ECG/ecg_signal_comparison.png)
+
+#### Power Spectral Density Comparison
+
+![ECG PSD Comparison](results/01_ECG/ecg_psd_comparison.png)
+
+### 2. CT Image Generation
+
+#### Baseline DCGAN
+
+![CT Baseline](results/02_CT/ct_baseline_samples.png)
+
+#### Improved DCGAN + EMA
+
+![CT Improved](results/02_CT/ct_improved_samples.png)
+
+#### Alternative WGAN-GP
+
+![CT WGAN-GP](results/02_CT/ct_wgan_gp_samples.png)
+
+### 3. X-ray Image Generation
+
+#### Baseline DCGAN
+
+![X-ray Baseline](results/03_Xray/xray_baseline_samples.png)
+
+#### Improved DCGAN + EMA
+
+![X-ray Improved](results/03_Xray/xray_improved_samples.png)
+
+#### Validation FID and KID Curves
+
+![X-ray Validation Metrics](results/03_Xray/xray_validation_metrics.png)
+
+### 4. MRI Image Generation
+
+#### Generative Model Comparison
+
+![MRI Model Comparison](results/04_MRI/mri_model_comparison.png)
+
+#### Similarity and Memorization Analysis
+
+![MRI Similarity Analysis](results/04_MRI/mri_similarity_analysis.png)
+
+All experimental figures and evaluation tables are available in the [results directory](results/).
+
+
 ## Key Findings
 
 | Modality | Selected Approach | Main Finding |
@@ -184,6 +253,37 @@ These findings highlight the importance of modality-specific model selection, da
 - Matplotlib
 - Google Colab
 
+
+## Installation and Usage
+
+### Requirements
+
+- Python 3
+- Google Colab or Jupyter Notebook
+- GPU recommended for model training
+
+### Installation
+
+Install the required Python packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Running the Experiments
+
+1. Download or clone this repository.
+2. Open the desired notebook from the `notebooks` directory.
+3. Configure the dataset and storage paths.
+4. Install the required dependencies.
+5. Run the notebook cells sequentially.
+6. Review the generated samples and evaluation metrics.
+
+The notebooks were developed using Google Colab. Some experiments require Google Drive access, dataset downloads, or previously saved model checkpoints.
+
+The original experimental outputs are retained for research documentation. Full reproducibility across different environments has not yet been verified.
+
+
 ## Limitations
 
 - Synthetic medical images and signals have not been clinically validated.
@@ -202,6 +302,25 @@ These findings highlight the importance of modality-specific model selection, da
 - Formal privacy and memorization evaluation
 - Downstream classification and detection experiments
 - Clinical validation with domain experts
+
+
+## Research Report
+
+The full research report includes theoretical background, model architectures, training strategies, experimental results, data leakage analysis, model comparisons, limitations, and future research directions.
+
+[Read the Full Research Report (PDF - Turkish)](docs/Research_Report_TR.pdf)
+
+## Experimental Results and Resources
+
+| Modality | Results and Figures |
+|---|---|
+| ECG | [ECG Results](results/01_ECG/) |
+| CT | [CT Results](results/02_CT/) |
+| X-ray | [X-ray Results](results/03_Xray/) |
+| MRI | [MRI Results](results/04_MRI/) |
+
+[Overall Model Comparison](results/05_Comparison/overall_model_summary.csv)
+
 
 ## Research Context
 
